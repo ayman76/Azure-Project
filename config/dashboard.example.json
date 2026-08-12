@@ -1,0 +1,30 @@
+{
+  "businessAchievementTags": ["business-achievement", "business-value", "customer-impact"],
+  "achievementCategoryTagMap": {
+    "customer-impact": "Customer",
+    "revenue": "Revenue",
+    "efficiency": "Operational Efficiency",
+    "product": "Product",
+    "compliance": "Compliance",
+    "technical-improvement": "Technical Improvement"
+  },
+  "stateCategoryMap": {
+    "New": "notStarted",
+    "To Do": "notStarted",
+    "Proposed": "notStarted",
+    "Backlog": "notStarted",
+    "Approved": "notStarted",
+    "Active": "inProgress",
+    "Committed": "inProgress",
+    "In Progress": "inProgress",
+    "Doing": "inProgress",
+    "Resolved": "inProgress",
+    "Done": "completed",
+    "Closed": "completed",
+    "Completed": "completed"
+  },
+  "sprintHealthThresholds": {
+    "yellow": 10,
+    "red": 25
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "azure-sprint-dashboard",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Local, read-only Azure Boards sprint progress and business achievements dashboard",
+  "engines": {
+    "node": ">=18.19"
+  },
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "concurrently -n backend,frontend -c blue,green \"npm:dev --workspace=backend\" \"npm:dev --workspace=frontend\"",
+    "build": "npm run build --workspace=backend && npm run build --workspace=frontend",
+    "test": "npm run test --workspace=backend && npm run test --workspace=frontend",
+    "test:backend": "npm run test --workspace=backend",
+    "test:frontend": "npm run test --workspace=frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
